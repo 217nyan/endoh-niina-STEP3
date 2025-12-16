@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.wrapper{
+    width: 900px;
+    padding-right: 50px;
+    padding-bottom: 50px;
+}
+
+#header{
+    width: 800px;
+    height: 100px;
+    background-color: rgb(198, 245, 245);
+    color: rgb(122, 121, 121);
+    text-align: center;
+    line-height: 100px;
+}
+
+.container{
+    display: flex;
+}
+
+#aside{
+    width: 250px;
+    height: 350px;
+    background-color: rgb(226, 184, 252);
+    color: rgb(122, 121, 121);
+}
+
+#aside ul{
+    list-style: disc;
+    padding-left: 40px;
+}
+
+#main{
+    width: 550px;
+    height: 350px;
+    background-color: rgb(249, 254, 174);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-table{
+    margin-bottom: 10px;
+}
+
+.submit-area{
+    text-align: right;
+}
+
+footer{
+    width: 800px;
+    height: 50px;
+    background-color: rgb(246, 220, 234);
+}
